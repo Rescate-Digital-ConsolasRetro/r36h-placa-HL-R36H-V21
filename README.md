@@ -12,7 +12,7 @@ Si tu consola **R36H (placa HL-R36H-V21)** se quedó en pantalla negra, no arran
 
 ## Descarga e integridad del archivo
 * **Archivo:** `r36h_hl-r36h-v21_clean-os.zip`
-* **Enlace principal (Google Drive):** [Pega aquí tu enlace público de Google Drive]
+* **Enlace principal (Google Drive):** [https://drive.google.com/file/d/1zivgS6y022bt_D3TdQCb_Q5UawyUn4YT/view?usp=sharing]
 * **Verificación SHA-256:** `Pega aquí el código SHA-256 de tu archivo .zip`
 
 *(Para verificar en Windows que tu descarga no se corrompió, abre CMD o PowerShell en la carpeta de descarga y ejecuta: `certutil -hashfile r36h_hl-r36h-v21_clean-os.zip SHA256`)*
