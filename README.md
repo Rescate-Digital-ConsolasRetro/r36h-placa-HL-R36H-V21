@@ -24,7 +24,7 @@ Si tu consola **R36H (placa HL-R36H-V21)** se quedó en pantalla negra, no arran
 
 ## Video tutorial paso a paso
 Mira la guía completa de restauración y configuración en el canal **Rescate Digital**:
-* ▶️ **Ver tutorial en YouTube:** [Pega aquí el enlace de tu video cuando lo publiques]
+* ▶️ **Ver tutorial en YouTube:** [https://youtu.be/Et7pywxwrx4]
 
 ## Soporte y comunidad
 * **Canal de YouTube:** [Rescate Digital](https://www.youtube.com/@rescate_digital)
