@@ -12,7 +12,7 @@ Si tu consola **R36H (placa HL-R36H-V21)** se quedó en pantalla negra, no arran
 
 ## Descarga e integridad del archivo
 * **Archivo:** `r36h_hl-r36h-v21_clean-os.zip`
-* **Enlace principal (Google Drive):** [google drive](https://drive.google.com/file/d/1zivgS6y022bt_D3TdQCb_Q5UawyUn4YT/view?usp=sharing)
+* **Enlace principal (Google Drive):** [google drive](https://drive.google.com/file/d/1mX9Vpi_GSLfpzT_VSZXj8rszzw9g0_M7/view?usp=sharing)
 
 ## Requisitos e instalación paso a paso
 1. **Verifica tu placa:** Retira la tapa de la batería de tu R36H y confirma que la etiqueta de la placa indique **`HL-R36H-V21`**.
